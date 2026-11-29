@@ -534,7 +534,8 @@
   }
 
   loadFromUrl();
-  if (location.hash === '#ears') state.cat = 'ear';
+  var HASH2CAT = { '#ears': 'ear', '#rings': 'ring', '#necklaces': 'necklace', '#bracelets': 'bracelet' };
+  if (HASH2CAT[location.hash]) state.cat = HASH2CAT[location.hash];
   bind();
   render();
 })();

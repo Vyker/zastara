@@ -37,6 +37,20 @@
   }
 
   /* ---------- navigation wiring ---------- */
+  var ANN_ROTATE = ['Free delivery on orders over 899 AED', '15% Stack Privilege on three or more pieces', 'Try stacks on \u2014 in the Stack Studio'];
+  (function () {
+    var el = document.querySelector('.za-ann'); if (!el) return;
+    var i = 0;
+    setInterval(function () {
+      i = (i + 1) % ANN_ROTATE.length;
+      el.style.transition = 'opacity .4s'; el.style.opacity = '0';
+      setTimeout(function () {
+        var n = el.firstChild;
+        if (n && n.nodeType === 3) n.nodeValue = ANN_ROTATE[i]; else el.textContent = ANN_ROTATE[i];
+        el.style.opacity = '1';
+      }, 420);
+    }, 4600);
+  })();
   var PATH_BY_KEY = {
     'home': 'index.html', 'collection-catalogue': 'collection.html', 'piece-detail': 'piece.html',
     'stack-studio': 'stack-studio.html', 'shopping-bag': 'bag.html', 'client-account': 'account.html',
