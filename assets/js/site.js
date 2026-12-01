@@ -483,7 +483,8 @@
     if (!grid) return 0;
     var arts = $all('article', grid), shown = 0;
     arts.forEach(function (a) {
-      var show = !kw || kw.test(a.textContent);
+      var cat = a.getAttribute('data-cat');
+      var show = !kw || (cat ? kw.test(cat) : kw.test(a.textContent));
       a.style.display = show ? '' : 'none';
       if (show) shown++;
     });
