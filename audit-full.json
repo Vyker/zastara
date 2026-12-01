@@ -1,0 +1,2693 @@
+[
+ {
+  "page": "index.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "index.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "index.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "index.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "index.html",
+  "i": 4,
+  "text": "shopping_bag0",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "index.html",
+  "i": 5,
+  "text": "Shop the Stack",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "index.html",
+  "i": 6,
+  "text": "Shop the Stack",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "index.html",
+  "i": 7,
+  "text": "Shop the Stack",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "index.html",
+  "i": 8,
+  "text": "Shop the Stack",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "index.html",
+  "i": 9,
+  "text": "Shop the Stack",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "index.html",
+  "i": 10,
+  "text": "Join ZASTARA",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "index.html",
+  "i": 11,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "index.html",
+  "i": 12,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "collection.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "collection.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 4,
+  "text": "shopping_bag9+",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "collection.html",
+  "i": 5,
+  "text": "All Pieces (38)",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "collection.html",
+  "i": 6,
+  "text": "Plain Bands",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 7,
+  "text": "Moissanite",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 8,
+  "text": "Textured",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 9,
+  "text": "Curated Sets",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 10,
+  "text": "Ear Cuffs",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 11,
+  "text": "tune Filter 3",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 12,
+  "text": "grid_view",
+  "aria": "Two column view",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 13,
+  "text": "view_agenda",
+  "aria": "Single column editorial view",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 14,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 15,
+  "text": "add Add to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 16,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 17,
+  "text": "add Add to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 18,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 19,
+  "text": "add Add to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 20,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 21,
+  "text": "add Add to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 22,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 23,
+  "text": "add Add to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 24,
+  "text": "More Designs Coming Soon expand_more",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 25,
+  "text": "close",
+  "aria": "Close",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 26,
+  "text": "1.5 - 2mm",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 27,
+  "text": "2.4mm",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 28,
+  "text": "3.0mm+",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 29,
+  "text": "Contoured",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 30,
+  "text": "48",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 31,
+  "text": "50",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 32,
+  "text": "52",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 33,
+  "text": "54",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 34,
+  "text": "56",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 35,
+  "text": "58",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 36,
+  "text": "Reset",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 37,
+  "text": "Apply Filters (38) check",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 38,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 39,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 40,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-eternity-stack.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "piece-eternity-stack.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "piece-eternity-stack.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-eternity-stack.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-eternity-stack.html",
+  "i": 4,
+  "text": "shopping_bag9+",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "piece-eternity-stack.html",
+  "i": 5,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-eternity-stack.html",
+  "i": 6,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-eternity-stack.html",
+  "i": 7,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-eternity-stack.html",
+  "i": 8,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-infinite-stack.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "piece-infinite-stack.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "piece-infinite-stack.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-infinite-stack.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-infinite-stack.html",
+  "i": 4,
+  "text": "shopping_bag9+",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "piece-infinite-stack.html",
+  "i": 5,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-infinite-stack.html",
+  "i": 6,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-infinite-stack.html",
+  "i": 7,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-infinite-stack.html",
+  "i": 8,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-sculpt-band.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "piece-sculpt-band.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "piece-sculpt-band.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-sculpt-band.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-sculpt-band.html",
+  "i": 4,
+  "text": "shopping_bag9+",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "piece-sculpt-band.html",
+  "i": 5,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-sculpt-band.html",
+  "i": 6,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-sculpt-band.html",
+  "i": 7,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "piece-sculpt-band.html",
+  "i": 8,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 4,
+  "text": "shopping_bag9+",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 5,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 6,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 7,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "our-story.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "our-story.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "our-story.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "our-story.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "our-story.html",
+  "i": 4,
+  "text": "shopping_bag9+",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "our-story.html",
+  "i": 5,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "our-story.html",
+  "i": 6,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "our-story.html",
+  "i": 7,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 4,
+  "text": "shopping_bag9+",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 5,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 6,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 7,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-bracelets.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-bracelets.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-bracelets.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-bracelets.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-bracelets.html",
+  "i": 4,
+  "text": "shopping_bag9+",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "stack-bracelets.html",
+  "i": 5,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-bracelets.html",
+  "i": 6,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-bracelets.html",
+  "i": 7,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 4,
+  "text": "shopping_bag9+",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 5,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 6,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 7,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 4,
+  "text": "shopping_bag9+",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 5,
+  "text": "Ring Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 6,
+  "text": "Necklace Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 7,
+  "text": "Bracelet Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 8,
+  "text": "Ear Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 9,
+  "text": "5",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 10,
+  "text": "6",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 11,
+  "text": "7",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 12,
+  "text": "8",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 13,
+  "text": "9",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 14,
+  "text": "Coming soon",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 15,
+  "text": "Add Selection to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 16,
+  "text": "Reset",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 17,
+  "text": "Minimal DuoFlat Edge + Marquise Eternity",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 18,
+  "text": "Try on",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 19,
+  "text": "Add Selection to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 20,
+  "text": "Reset",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 21,
+  "text": "Minimal DuoFlat Edge + Marquise Eternity",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 22,
+  "text": "The Infinite StackFlat Edge + Marquise +",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 23,
+  "text": "Statement StackBloom + Baguette + Eterni",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 24,
+  "text": "Lobe Story",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 25,
+  "text": "Helix Line",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 26,
+  "text": "Full Curation",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 27,
+  "text": "Reset",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 28,
+  "text": "Helix",
+  "aria": "Move selected piece to Helix zone",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 29,
+  "text": "Forward Helix",
+  "aria": "Move selected piece to Forward Helix zone",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 30,
+  "text": "Flat",
+  "aria": "Move selected piece to Flat zone",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 31,
+  "text": "Daith",
+  "aria": "Move selected piece to Daith zone",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 32,
+  "text": "Conch",
+  "aria": "Move selected piece to Conch zone",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 33,
+  "text": "Tragus",
+  "aria": "Move selected piece to Tragus zone",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 34,
+  "text": "Upper Lobe",
+  "aria": "Move selected piece to Upper Lobe zone",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 35,
+  "text": "Lobe",
+  "aria": "Move selected piece to Lobe zone",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 36,
+  "text": "On",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 37,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 38,
+  "text": "On",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 39,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 40,
+  "text": "On",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 41,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 42,
+  "text": "On",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 43,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 44,
+  "text": "Try on",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 45,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 46,
+  "text": "Try on",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 47,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 48,
+  "text": "Try on",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 49,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 50,
+  "text": "Try on",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 51,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 52,
+  "text": "Try on",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 53,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 54,
+  "text": "Add selection to bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 55,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 56,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-studio.html",
+  "i": 57,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "bag.html",
+  "i": 0,
+  "text": "arrow_back_ios_new",
+  "aria": "Go back",
+  "oc": true,
+  "wired": false,
+  "outcome": "NAV->stack-studio.html"
+ },
+ {
+  "page": "bag.html",
+  "i": 1,
+  "text": "share",
+  "aria": "Share piece",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "bag.html",
+  "i": 2,
+  "text": "favorite_border",
+  "aria": "Add wishlist item to bag",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "bag.html",
+  "i": 3,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "bag.html",
+  "i": 4,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "bag.html",
+  "i": 5,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "bag.html",
+  "i": 6,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "bag.html",
+  "i": 7,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "bag.html",
+  "i": 8,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "bag.html",
+  "i": 9,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 10,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 11,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 12,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 13,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 14,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 15,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 16,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 17,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 18,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 19,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 20,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 21,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 22,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 23,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 24,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 25,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 26,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 27,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 28,
+  "text": "Proceed to Secure Checkout AED 5,058 arr",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "NAV->checkout.html"
+ },
+ {
+  "page": "bag.html",
+  "i": 29,
+  "text": " Pay Express",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "NAV->checkout.html"
+ },
+ {
+  "page": "bag.html",
+  "i": 30,
+  "text": "G Pay Instant",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "NAV->checkout.html"
+ },
+ {
+  "page": "bag.html",
+  "i": 31,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "bag.html",
+  "i": 32,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "bag.html",
+  "i": 33,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "checkout.html",
+  "i": 0,
+  "text": "arrow_back_ios_new",
+  "aria": "Go back",
+  "oc": true,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "checkout.html",
+  "i": 1,
+  "text": "share",
+  "aria": "Share piece",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "checkout.html",
+  "i": 2,
+  "text": "favorite_border",
+  "aria": "Add wishlist item to bag",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "checkout.html",
+  "i": 3,
+  "text": "Pay",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "checkout.html",
+  "i": 4,
+  "text": "G Pay",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "checkout.html",
+  "i": 5,
+  "text": "verified_user Confirm & Dispatch Stack ·",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "NAV->confirmation.html"
+ },
+ {
+  "page": "checkout.html",
+  "i": 6,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "checkout.html",
+  "i": 7,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "checkout.html",
+  "i": 8,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "confirmation.html",
+  "i": 0,
+  "text": "arrow_back_ios_new",
+  "aria": "Go back",
+  "oc": true,
+  "wired": false,
+  "outcome": "NAV->checkout.html"
+ },
+ {
+  "page": "confirmation.html",
+  "i": 1,
+  "text": "share",
+  "aria": "Share piece",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "confirmation.html",
+  "i": 2,
+  "text": "favorite_border",
+  "aria": "Add wishlist item to bag",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "confirmation.html",
+  "i": 3,
+  "text": "chat WHATSAPP CONTACT",
+  "aria": "",
+  "oc": true,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "confirmation.html",
+  "i": 4,
+  "text": "content_copy COPY TRACKING",
+  "aria": "",
+  "oc": true,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "confirmation.html",
+  "i": 5,
+  "text": "download DOWNLOAD TAX INVOICE (PDF)",
+  "aria": "",
+  "oc": true,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "confirmation.html",
+  "i": 6,
+  "text": "RETURN TO HOME",
+  "aria": "",
+  "oc": true,
+  "wired": false,
+  "outcome": "NAV->checkout.html"
+ },
+ {
+  "page": "confirmation.html",
+  "i": 7,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "confirmation.html",
+  "i": 8,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "confirmation.html",
+  "i": 9,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "account.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "account.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 4,
+  "text": "shopping_bag0",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "account.html",
+  "i": 5,
+  "text": "tune",
+  "aria": "Settings and security",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 6,
+  "text": "Saved Stacks (3)",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "account.html",
+  "i": 7,
+  "text": "Orders (2)",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 8,
+  "text": "Vault & Fit",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 9,
+  "text": "Inspect Vehicle Telemetry & Delivery Dos",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 10,
+  "text": "ios_share",
+  "aria": "Share Stack",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 11,
+  "text": "content_copy",
+  "aria": "Duplicate Stack",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 12,
+  "text": "tune Edit in Studio",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "NAV->stack-studio.html"
+ },
+ {
+  "page": "account.html",
+  "i": 13,
+  "text": "shopping_bag Add to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 14,
+  "text": "ios_share",
+  "aria": "Share Stack",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 15,
+  "text": "Studio",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 16,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 17,
+  "text": "ios_share",
+  "aria": "Share Stack",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 18,
+  "text": "Inspect",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 19,
+  "text": "Add to Bag",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 20,
+  "text": "Update",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 21,
+  "text": "cleaning_services Ultrasonic Cleansing C",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 22,
+  "text": "military_tech Rhodium Warranty 12 Months",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 23,
+  "text": "logout Sign Out",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 24,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 25,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "account.html",
+  "i": 26,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "shipping.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "shipping.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "shipping.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "shipping.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "shipping.html",
+  "i": 4,
+  "text": "shopping_bag3",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "shipping.html",
+  "i": 5,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "shipping.html",
+  "i": 6,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "shipping.html",
+  "i": 7,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "returns.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "returns.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "returns.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "returns.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "returns.html",
+  "i": 4,
+  "text": "shopping_bag3",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "returns.html",
+  "i": 5,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "returns.html",
+  "i": 6,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "returns.html",
+  "i": 7,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "sizing.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "sizing.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "sizing.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "sizing.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "sizing.html",
+  "i": 4,
+  "text": "shopping_bag3",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "sizing.html",
+  "i": 5,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "sizing.html",
+  "i": 6,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "sizing.html",
+  "i": 7,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "faq.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "faq.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "faq.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "faq.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "faq.html",
+  "i": 4,
+  "text": "shopping_bag3",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "faq.html",
+  "i": 5,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "faq.html",
+  "i": 6,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "faq.html",
+  "i": 7,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "contact.html",
+  "i": 0,
+  "text": "menu",
+  "aria": "Navigation menu",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "contact.html",
+  "i": 1,
+  "text": "search",
+  "aria": "Search boutique",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "contact.html",
+  "i": 2,
+  "text": "EN|ع",
+  "aria": "Switch language",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "contact.html",
+  "i": 3,
+  "text": "favorite",
+  "aria": "Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "contact.html",
+  "i": 4,
+  "text": "shopping_bag3",
+  "aria": "Cart with items",
+  "oc": false,
+  "wired": false,
+  "outcome": "NAV->bag.html"
+ },
+ {
+  "page": "contact.html",
+  "i": 5,
+  "text": "SIGN ME UP",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "contact.html",
+  "i": 6,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "contact.html",
+  "i": 7,
+  "text": "Privacy Policy",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ }
+]

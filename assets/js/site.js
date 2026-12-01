@@ -27,6 +27,7 @@
   /* ---------- cart badge ---------- */
   function updateBadges() {
     var count = getCart().reduce(function (s, i) { return s + i.qty; }, 0);
+    $all('nav a[data-path="shopping-bag"] span.absolute').forEach(function (b) { b.textContent = count > 9 ? '9+' : String(count); b.style.display = count ? '' : 'none'; });
     $all('header button[aria-label*="Cart" i]').forEach(function (btn) {
       var badge = btn.querySelector('span.absolute') || btn.appendChild(Object.assign(document.createElement('span'), {
         className: 'absolute top-2 right-1.5 w-4 h-4 rounded-full bg-primary-container text-on-primary font-label-caps text-[9px] flex items-center justify-center font-semibold leading-none'
@@ -803,7 +804,7 @@
     '.za-ann{position:fixed;top:0;left:0;right:0;z-index:60;height:36px;display:flex;align-items:center;justify-content:center;background:#521c38;color:#f2e9ee;font-size:9px;letter-spacing:.28em;text-transform:uppercase;font-family:Inter,system-ui,sans-serif;padding:0 12px;text-align:center;}' +
     'body>main{padding-top:6.75rem !important;}' +
     '.za-pay{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:26px;padding:0 8px;border:1px solid #d8d0cc;border-radius:4px;font-size:10px;letter-spacing:.08em;color:#380622;background:#fff;}' +
-    '@media(max-width:639px){header button[aria-label="Switch language"]{display:none !important}body>main{padding-top:7.5rem !important}}';
+    '@media(max-width:639px){header button[aria-label="Switch language"]{display:none !important}body>main{padding-top:5.75rem !important}}';
   document.head.appendChild(css);
 
   function wireFooter() {
@@ -811,7 +812,7 @@
       if (b.classList.contains('za-wired')) return;
       var t = norm(b);
       b.classList.add('za-wired');
-      if (/sign me up|subscribe/.test(t)) {
+      if (/sign me up|subscribe|join/.test(t)) {
         b.addEventListener('click', function () {
           var i = document.querySelector('.za-news-email');
           if (i && i.value && /.+@.+\..+/.test(i.value)) { toast('Welcome to ZASTARA — check your inbox'); i.value = ''; }
