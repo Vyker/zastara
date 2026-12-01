@@ -1,3 +1,9 @@
+/* ZASTARA Stack Studio.
+ * Product config: RINGS / EARRINGS / NECKLACES / BRACELETS arrays below — each piece:
+ *   { id, name, sub, price, thumb, cut, worn, ar }  (price in AED, images in assets/img)
+ * Stage geometry: GEO[cat] maps piece id -> { x, y, w, rot, zi } in the 1254px stage space;
+ *   ear zones are slot -> {x, y} piercing positions. To add a product: append the piece
+ *   object + a GEO placement entry (ear: assign it a compatible zone). */
 /* ZASTARA Stack Studio engine — rings, necklaces, ears. Reuses site.js helpers ($, $all, norm, toast). */
 (function () {
   'use strict';
@@ -532,6 +538,55 @@
   window.addEventListener('resize', render);
   baseImg.addEventListener('load', render);
   }
+
+  /* ---- Stage 3: undo / save / share ---- */
+  var ZA_HIST = {};
+  (function () {
+    var _r = render;
+    render = function () {
+      try {
+        if (!window.__zaNoHist) {
+          var c = state.cat, h = ZA_HIST[c] || (ZA_HIST[c] = {});
+          var s = JSON.stringify(cat().items);
+          if (h.last !== s) { h.prev = h.last; h.last = s; }
+        }
+      } catch (e) {}
+      _r();
+    };
+  })();
+  function zaUndo() {
+    var h = ZA_HIST[state.cat];
+    if (!h || !h.prev) { toast('Nothing to undo'); return; }
+    window.__zaNoHist = true;
+    cat().items = JSON.parse(h.prev);
+    var t = h.last; h.last = h.prev; h.prev = t;
+    window.__zaNoHist = false;
+    render();
+    toast('Undone');
+  }
+  function zaSave() {
+    try {
+      var l = JSON.parse(localStorage.getItem('zastara_saved_v1') || '[]');
+      l.push({ c: state.cat, i: cat().items, s: cat().size || null, ts: Date.now() });
+      localStorage.setItem('zastara_saved_v1', JSON.stringify(l));
+      toast('Stack saved on this device');
+    } catch (e) { toast('Could not save stack'); }
+  }
+  function zaShare() {
+    var url = location.origin + location.pathname + '?stack=' + btoa(JSON.stringify({ c: state.cat, i: (state.cat === 'ear' ? cat().items : cat().items.map(function (x) { return x.id; })) }));
+    if (navigator.share) { navigator.share({ title: 'My ZASTARA stack', url: url }).catch(function () {}); }
+    else if (navigator.clipboard) { navigator.clipboard.writeText(url).then(function () { toast('Stack link copied'); }, function () { toast(url); }); }
+    else toast('Sharing not available');
+  }
+  (function () {
+    var anchor = document.getElementById('za-clear') || document.getElementById('add-stack-to-bag');
+    if (anchor) {
+      anchor.insertAdjacentHTML('afterend', '<div class="flex items-center justify-center gap-6 mt-3 pb-1 font-label-specs text-[10px] uppercase tracking-[0.14em] text-secondary"><button class="za-util-undo flex items-center gap-1 hover:text-primary min-h-[28px] py-1 active:scale-95 transition-all"><span class="material-symbols-outlined text-[14px]">undo</span>Undo</button><button class="za-util-save flex items-center gap-1 hover:text-primary min-h-[28px] py-1 active:scale-95 transition-all"><span class="material-symbols-outlined text-[14px]">bookmark</span>Save</button><button class="za-util-share flex items-center gap-1 hover:text-primary min-h-[28px] py-1 active:scale-95 transition-all"><span class="material-symbols-outlined text-[14px]">share</span>Share</button></div>');
+      anchor.parentNode.querySelector('.za-util-undo').addEventListener('click', zaUndo);
+      anchor.parentNode.querySelector('.za-util-save').addEventListener('click', zaSave);
+      anchor.parentNode.querySelector('.za-util-share').addEventListener('click', zaShare);
+    }
+  })();
 
   loadFromUrl();
   var HASH2CAT = { '#ears': 'ear', '#rings': 'ring', '#necklaces': 'necklace', '#bracelets': 'bracelet' };

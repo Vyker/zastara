@@ -63,7 +63,7 @@
 </div>
 <section class="bg-white rounded-sm border border-[#e8e2df] p-4">
 <div class="flex items-center justify-between gap-2 mb-3"><span class="font-label-caps text-label-caps tracking-widest uppercase text-primary">Your Stack</span><span class="font-display text-2xl text-primary" id="za-onsel">3 on &middot; AED 610</span></div>
-<button id="add-stack-to-bag" class="za-wired w-full py-3.5 bg-primary text-on-primary font-label-caps text-label-caps tracking-[0.2em] uppercase hover:bg-[#4d0f31] active:scale-[0.99] transition-all">Add Selection to Bag</button>
+<button id="add-stack-to-bag" class="za-wired w-full py-3.5 bg-primary text-on-primary font-label-caps text-label-caps tracking-[0.2em] uppercase hover:bg-[#4d0f31] active:scale-[0.99] transition-all">Add Entire Stack to Bag</button>
 <button id="za-clear" class="za-wired w-full mt-2 py-2.5 border border-primary/40 text-primary font-label-caps text-[11px] tracking-widest uppercase rounded-sm hover:bg-[#d7e3ef]/40">Reset</button>
 </section>
 </aside>
@@ -256,7 +256,7 @@ body.ze-aim .ze-zone:not(.ze-bad) i{animation:za-pulse 1.1s ease-in-out infinite
 <p class="font-label-specs text-[10px] uppercase tracking-[0.2em] text-secondary mt-1" id="aim-note">Tap a piece photo or the earring on the ear, then a zone</p>
 <div class="flex items-center justify-between border-t border-[#e8e2df] pt-4 mt-2">
 <span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider" id="sel-note">4 on · AED 1,300</span>
-<button id="add-all" class="border border-primary text-primary hover:bg-primary hover:text-on-primary px-5 py-2 font-label-caps text-[10px] uppercase tracking-[0.25em] transition-colors">Add selection to bag</button>
+<button id="add-all" class="border border-primary text-primary hover:bg-primary hover:text-on-primary px-5 py-2 font-label-caps text-[10px] uppercase tracking-[0.25em] transition-colors">Add Entire Stack to Bag</button>
 </div>
 </div>
 </div>
@@ -454,6 +454,47 @@ body.ze-aim .ze-zone:not(.ze-bad) i{animation:za-pulse 1.1s ease-in-out infinite
       toast(n + ' piece' + (n > 1 ? 's' : '') + ' added — AED ' + money(sum));
     });
   }
+  /* ---- Stage 3: share-link import + undo/save/share ---- */
+  (function () {
+    var m = location.search.match(/[?&]stack=([^&]+)/);
+    if (m) { try {
+      var d = JSON.parse(atob(m[1]));
+      if (d && d.c === 'ear' && d.i && Object.keys(d.i).length) {
+        Object.keys(on).forEach(function (k) { delete on[k]; });
+        Object.keys(d.i).forEach(function (k) { if (PIECES[k] && d.i[k]) on[k] = d.i[k]; });
+      }
+    } catch (e) {} }
+    var _h = { last: null, prev: null }, _nh = false, _rf = refresh;
+    refresh = function () { try { if (!_nh) { var s = JSON.stringify([on, place]); if (_h.last !== s) { _h.prev = _h.last; _h.last = s; } } } catch (e) {} _rf(); };
+    var bar = document.getElementById('add-all');
+    if (bar) {
+      bar.insertAdjacentHTML('afterend', '<div class="flex items-center justify-center gap-6 mt-3 pb-1 font-label-specs text-[10px] uppercase tracking-[0.14em] text-secondary"><button class="za-util-undo flex items-center gap-1 hover:text-primary min-h-[28px] py-1 active:scale-95 transition-all"><span class="material-symbols-outlined text-[14px]">undo</span>Undo</button><button class="za-util-save flex items-center gap-1 hover:text-primary min-h-[28px] py-1 active:scale-95 transition-all"><span class="material-symbols-outlined text-[14px]">bookmark</span>Save</button><button class="za-util-share flex items-center gap-1 hover:text-primary min-h-[28px] py-1 active:scale-95 transition-all"><span class="material-symbols-outlined text-[14px]">share</span>Share</button></div>');
+      bar.parentNode.querySelector('.za-util-undo').addEventListener('click', function () {
+        if (!_h.prev) { toast('Nothing to undo'); return; }
+        var snap = JSON.parse(_h.prev);
+        _nh = true;
+        Object.keys(on).forEach(function (k) { delete on[k]; });
+        Object.keys(snap[0]).forEach(function (k) { on[k] = snap[0][k]; });
+        if (snap[1] && typeof place === 'object') { Object.keys(place).forEach(function (k) { delete place[k]; }); Object.assign(place, snap[1]); }
+        var t = _h.last; _h.last = _h.prev; _h.prev = t;
+        _nh = false; refresh(); toast('Undone');
+      });
+      bar.parentNode.querySelector('.za-util-save').addEventListener('click', function () {
+        try {
+          var l = JSON.parse(localStorage.getItem('zastara_saved_v1') || '[]');
+          l.push({ c: 'ear', i: on, ts: Date.now() });
+          localStorage.setItem('zastara_saved_v1', JSON.stringify(l));
+          toast('Stack saved on this device');
+        } catch (e) { toast('Could not save stack'); }
+      });
+      bar.parentNode.querySelector('.za-util-share').addEventListener('click', function () {
+        var url = location.origin + location.pathname + '?stack=' + btoa(JSON.stringify({ c: 'ear', i: on }));
+        if (navigator.share) { navigator.share({ title: 'My ZASTARA ear stack', url: url }).catch(function () {}); }
+        else if (navigator.clipboard) { navigator.clipboard.writeText(url).then(function () { toast('Stack link copied'); }, function () { toast(url); }); }
+        else toast('Sharing not available');
+      });
+    }
+  })();
   refresh();
 })();
 </script>
