@@ -38,7 +38,7 @@
   }
 
   /* ---------- navigation wiring ---------- */
-  var ANN_ROTATE = ['Free delivery on orders over 899 AED', '15% Stack Privilege on three or more pieces', 'Try stacks on \u2014 in the Stack Studio'];
+  var ANN_ROTATE = ['Free delivery on orders over 899 AED', '15% Stack Privilege on three or more pieces'];
   (function () {
     var el = document.querySelector('.za-ann'); if (!el) return;
     var i = 0;
