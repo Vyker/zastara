@@ -474,7 +474,7 @@
 
   /* collection: category filter chips, view toggle, filter panel, ?q= */
   var CAT_KEYWORDS = {
-    'plain': /plain|core band/i, 'moissanite': /moissanite|solitaire|brilliant/i,
+    'essentials': /plain|essential|core band/i, 'plain': /plain|core band/i, 'moissanite': /moissanite|solitaire|brilliant/i,
     'textured': /fluted|textured|chevron|hugger|pav/i, 'sets': /set|triad|stack of|curated/i,
     'ear': /ear|cuff|huggie/i,
     'rings': /\brings\b/, 'necklaces': /necklace/i, 'bracelets': /bracelet|bangle/i
