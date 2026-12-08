@@ -476,7 +476,8 @@
   var CAT_KEYWORDS = {
     'plain': /plain|core band/i, 'moissanite': /moissanite|solitaire|brilliant/i,
     'textured': /fluted|textured|chevron|hugger|pav/i, 'sets': /set|triad|stack of|curated/i,
-    'ear': /ear|cuff|huggie/i
+    'ear': /ear|cuff|huggie/i,
+    'rings': /\brings\b/, 'necklaces': /necklace/i, 'bracelets': /bracelet|bangle/i
   };
   function filterGrid(kw, label) {
     var grid = document.getElementById('catalogGrid') || $('main .grid');
