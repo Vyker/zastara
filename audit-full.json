@@ -164,7 +164,7 @@
  {
   "page": "collection.html",
   "i": 5,
-  "text": "All Pieces (5)",
+  "text": "All Pieces (23)",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -182,15 +182,6 @@
  {
   "page": "collection.html",
   "i": 7,
-  "text": "Moissanite",
-  "aria": "",
-  "oc": false,
-  "wired": true,
-  "outcome": "TOAST"
- },
- {
-  "page": "collection.html",
-  "i": 8,
   "text": "Curated Sets",
   "aria": "",
   "oc": false,
@@ -199,7 +190,43 @@
  },
  {
   "page": "collection.html",
+  "i": 8,
+  "text": "Rings",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
   "i": 9,
+  "text": "Earrings",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 10,
+  "text": "Necklaces",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 11,
+  "text": "Bracelets",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 12,
   "text": "tune Filter 3",
   "aria": "",
   "oc": false,
@@ -208,7 +235,7 @@
  },
  {
   "page": "collection.html",
-  "i": 10,
+  "i": 13,
   "text": "grid_view",
   "aria": "Two column view",
   "oc": false,
@@ -217,7 +244,7 @@
  },
  {
   "page": "collection.html",
-  "i": 11,
+  "i": 14,
   "text": "view_agenda",
   "aria": "Single column editorial view",
   "oc": false,
@@ -226,36 +253,9 @@
  },
  {
   "page": "collection.html",
-  "i": 12,
-  "text": "favorite",
-  "aria": "Save to Wishlist",
-  "oc": false,
-  "wired": true,
-  "outcome": "TOAST"
- },
- {
-  "page": "collection.html",
-  "i": 13,
-  "text": "add Add to Stack",
-  "aria": "",
-  "oc": false,
-  "wired": true,
-  "outcome": "TOAST"
- },
- {
-  "page": "collection.html",
-  "i": 14,
-  "text": "favorite",
-  "aria": "Save to Wishlist",
-  "oc": false,
-  "wired": true,
-  "outcome": "TOAST"
- },
- {
-  "page": "collection.html",
   "i": 15,
-  "text": "add Add to Stack",
-  "aria": "",
+  "text": "favorite",
+  "aria": "Save to Wishlist",
   "oc": false,
   "wired": true,
   "outcome": "TOAST"
@@ -263,8 +263,8 @@
  {
   "page": "collection.html",
   "i": 16,
-  "text": "favorite",
-  "aria": "Save to Wishlist",
+  "text": "add Add to Stack",
+  "aria": "",
   "oc": false,
   "wired": true,
   "outcome": "TOAST"
@@ -272,8 +272,8 @@
  {
   "page": "collection.html",
   "i": 17,
-  "text": "add Add to Stack",
-  "aria": "",
+  "text": "favorite",
+  "aria": "Save to Wishlist",
   "oc": false,
   "wired": true,
   "outcome": "TOAST"
@@ -281,8 +281,8 @@
  {
   "page": "collection.html",
   "i": 18,
-  "text": "favorite",
-  "aria": "Save to Wishlist",
+  "text": "add Add to Stack",
+  "aria": "",
   "oc": false,
   "wired": true,
   "outcome": "TOAST"
@@ -290,15 +290,6 @@
  {
   "page": "collection.html",
   "i": 19,
-  "text": "add Add to Stack",
-  "aria": "",
-  "oc": false,
-  "wired": true,
-  "outcome": "TOAST"
- },
- {
-  "page": "collection.html",
-  "i": 20,
   "text": "favorite",
   "aria": "Save to Wishlist",
   "oc": false,
@@ -307,7 +298,7 @@
  },
  {
   "page": "collection.html",
-  "i": 21,
+  "i": 20,
   "text": "add Add to Stack",
   "aria": "",
   "oc": false,
@@ -316,62 +307,71 @@
  },
  {
   "page": "collection.html",
+  "i": 21,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
   "i": 22,
-  "text": "More Designs Coming Soon expand_more",
+  "text": "add Add to Stack",
   "aria": "",
   "oc": false,
-  "wired": false,
+  "wired": true,
   "outcome": "TOAST"
  },
  {
   "page": "collection.html",
   "i": 23,
-  "text": "close",
-  "aria": "Close",
+  "text": "favorite",
+  "aria": "Save to Wishlist",
   "oc": false,
-  "wired": false,
+  "wired": true,
   "outcome": "TOAST"
  },
  {
   "page": "collection.html",
   "i": 24,
-  "text": "1.5 - 2mm",
+  "text": "add Add to Stack",
   "aria": "",
   "oc": false,
-  "wired": false,
+  "wired": true,
   "outcome": "TOAST"
  },
  {
   "page": "collection.html",
   "i": 25,
-  "text": "2.4mm",
-  "aria": "",
+  "text": "favorite",
+  "aria": "Save to Wishlist",
   "oc": false,
-  "wired": false,
+  "wired": true,
   "outcome": "TOAST"
  },
  {
   "page": "collection.html",
   "i": 26,
-  "text": "3.0mm+",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
-  "wired": false,
+  "wired": true,
   "outcome": "TOAST"
  },
  {
   "page": "collection.html",
   "i": 27,
-  "text": "Contoured",
-  "aria": "",
+  "text": "favorite",
+  "aria": "Save to Wishlist",
   "oc": false,
-  "wired": false,
+  "wired": true,
   "outcome": "TOAST"
  },
  {
   "page": "collection.html",
   "i": 28,
-  "text": "48",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -380,8 +380,8 @@
  {
   "page": "collection.html",
   "i": 29,
-  "text": "50",
-  "aria": "",
+  "text": "favorite",
+  "aria": "Save to Wishlist",
   "oc": false,
   "wired": true,
   "outcome": "TOAST"
@@ -389,7 +389,7 @@
  {
   "page": "collection.html",
   "i": 30,
-  "text": "52",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -398,8 +398,8 @@
  {
   "page": "collection.html",
   "i": 31,
-  "text": "54",
-  "aria": "",
+  "text": "favorite",
+  "aria": "Save to Wishlist",
   "oc": false,
   "wired": true,
   "outcome": "TOAST"
@@ -407,7 +407,7 @@
  {
   "page": "collection.html",
   "i": 32,
-  "text": "56",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -416,8 +416,8 @@
  {
   "page": "collection.html",
   "i": 33,
-  "text": "58",
-  "aria": "",
+  "text": "favorite",
+  "aria": "Save to Wishlist",
   "oc": false,
   "wired": true,
   "outcome": "TOAST"
@@ -425,7 +425,7 @@
  {
   "page": "collection.html",
   "i": 34,
-  "text": "Reset",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -434,8 +434,8 @@
  {
   "page": "collection.html",
   "i": 35,
-  "text": "Apply Filters (38) check",
-  "aria": "",
+  "text": "favorite",
+  "aria": "Save to Wishlist",
   "oc": false,
   "wired": true,
   "outcome": "TOAST"
@@ -443,7 +443,7 @@
  {
   "page": "collection.html",
   "i": 36,
-  "text": "Join ZASTARA",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -452,6 +452,357 @@
  {
   "page": "collection.html",
   "i": 37,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 38,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 39,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 40,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 41,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 42,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 43,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 44,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 45,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 46,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 47,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 48,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 49,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 50,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 51,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 52,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 53,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 54,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 55,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 56,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 57,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 58,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 59,
+  "text": "favorite",
+  "aria": "Save to Wishlist",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 60,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 61,
+  "text": "More Designs Coming Soon expand_more",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 62,
+  "text": "close",
+  "aria": "Close",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 63,
+  "text": "1.5 - 2mm",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 64,
+  "text": "2.4mm",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 65,
+  "text": "3.0mm+",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 66,
+  "text": "Contoured",
+  "aria": "",
+  "oc": false,
+  "wired": false,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 67,
+  "text": "48",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 68,
+  "text": "50",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 69,
+  "text": "52",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 70,
+  "text": "54",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 71,
+  "text": "56",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 72,
+  "text": "58",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 73,
+  "text": "Reset",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 74,
+  "text": "Apply Filters (38) check",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 75,
+  "text": "Join ZASTARA",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "collection.html",
+  "i": 76,
   "text": "Terms & Conditions",
   "aria": "",
   "oc": false,
@@ -460,7 +811,7 @@
  },
  {
   "page": "collection.html",
-  "i": 38,
+  "i": 77,
   "text": "Privacy Policy",
   "aria": "",
   "oc": false,
@@ -839,7 +1190,7 @@
  {
   "page": "stack-rings.html",
   "i": 5,
-  "text": "Join ZASTARA",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -848,7 +1199,7 @@
  {
   "page": "stack-rings.html",
   "i": 6,
-  "text": "Terms & Conditions",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -857,6 +1208,51 @@
  {
   "page": "stack-rings.html",
   "i": 7,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 8,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 9,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 10,
+  "text": "Join ZASTARA",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 11,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-rings.html",
+  "i": 12,
   "text": "Privacy Policy",
   "aria": "",
   "oc": false,
@@ -983,7 +1379,7 @@
  {
   "page": "stack-necklaces.html",
   "i": 5,
-  "text": "Join ZASTARA",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -992,7 +1388,7 @@
  {
   "page": "stack-necklaces.html",
   "i": 6,
-  "text": "Terms & Conditions",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -1001,6 +1397,51 @@
  {
   "page": "stack-necklaces.html",
   "i": 7,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 8,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 9,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 10,
+  "text": "Join ZASTARA",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 11,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-necklaces.html",
+  "i": 12,
   "text": "Privacy Policy",
   "aria": "",
   "oc": false,
@@ -1055,7 +1496,7 @@
  {
   "page": "stack-bracelets.html",
   "i": 5,
-  "text": "Join ZASTARA",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -1064,7 +1505,7 @@
  {
   "page": "stack-bracelets.html",
   "i": 6,
-  "text": "Terms & Conditions",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -1073,6 +1514,24 @@
  {
   "page": "stack-bracelets.html",
   "i": 7,
+  "text": "Join ZASTARA",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-bracelets.html",
+  "i": 8,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-bracelets.html",
+  "i": 9,
   "text": "Privacy Policy",
   "aria": "",
   "oc": false,
@@ -1127,7 +1586,7 @@
  {
   "page": "stack-ears.html",
   "i": 5,
-  "text": "Join ZASTARA",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -1136,7 +1595,7 @@
  {
   "page": "stack-ears.html",
   "i": 6,
-  "text": "Terms & Conditions",
+  "text": "addAdd to Stack",
   "aria": "",
   "oc": false,
   "wired": true,
@@ -1145,6 +1604,60 @@
  {
   "page": "stack-ears.html",
   "i": 7,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 8,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 9,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 10,
+  "text": "addAdd to Stack",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 11,
+  "text": "Join ZASTARA",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 12,
+  "text": "Terms & Conditions",
+  "aria": "",
+  "oc": false,
+  "wired": true,
+  "outcome": "TOAST"
+ },
+ {
+  "page": "stack-ears.html",
+  "i": 13,
   "text": "Privacy Policy",
   "aria": "",
   "oc": false,
@@ -1806,7 +2319,7 @@
   "aria": "Increase quantity",
   "oc": false,
   "wired": false,
-  "outcome": "TOAST"
+  "outcome": "DOMCHG"
  },
  {
   "page": "bag.html",
@@ -1964,6 +2477,249 @@
  {
   "page": "bag.html",
   "i": 26,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 27,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 28,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 29,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 30,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 31,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 32,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 33,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 34,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 35,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 36,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 37,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 38,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 39,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 40,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 41,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 42,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 43,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 44,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 45,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 46,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 47,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 48,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 49,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 50,
+  "text": "+",
+  "aria": "Increase quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 51,
+  "text": "close",
+  "aria": "Remove item",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 52,
+  "text": "-",
+  "aria": "Decrease quantity",
+  "oc": false,
+  "wired": false,
+  "outcome": "DOMCHG"
+ },
+ {
+  "page": "bag.html",
+  "i": 53,
   "text": " Pay Express",
   "aria": "",
   "oc": false,
@@ -1972,7 +2728,7 @@
  },
  {
   "page": "bag.html",
-  "i": 27,
+  "i": 54,
   "text": "G Pay Instant",
   "aria": "",
   "oc": false,
@@ -1981,7 +2737,7 @@
  },
  {
   "page": "bag.html",
-  "i": 28,
+  "i": 55,
   "text": "Join ZASTARA",
   "aria": "",
   "oc": false,
@@ -1990,7 +2746,7 @@
  },
  {
   "page": "bag.html",
-  "i": 29,
+  "i": 56,
   "text": "Terms & Conditions",
   "aria": "",
   "oc": false,
@@ -1999,7 +2755,7 @@
  },
  {
   "page": "bag.html",
-  "i": 30,
+  "i": 57,
   "text": "Privacy Policy",
   "aria": "",
   "oc": false,
